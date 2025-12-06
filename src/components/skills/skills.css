@@ -1,0 +1,60 @@
+/* Neon / glow helper classes (replace theme(...) with actual hex values) */
+
+:root {
+  --skill-bg: #121212;
+  --skill-cyan: #00ffff;
+  --skill-blue: #40c4ff;
+  --skill-purple: #aa00ff;
+  --skill-pink: #ff4081;
+  --skill-lime: #76ff03;
+  --skill-magenta: #d500f9;
+  --skill-orange: #ffab40;
+}
+
+/* replace Tailwind's theme() usage with the colors above */
+.text-glow-cyan {
+  text-shadow:
+    0 0 5px var(--skill-cyan),
+    0 0 10px var(--skill-cyan),
+    0 0 20px var(--skill-cyan),
+    0 0 30px var(--skill-cyan),
+    0 0 40px var(--skill-cyan),
+    0 0 55px var(--skill-cyan),
+    0 0 75px var(--skill-cyan);
+}
+
+/* box glows */
+.box-glow-blue {
+  box-shadow: 0 0 10px var(--skill-blue), 0 0 20px var(--skill-blue), inset 0 0 5px var(--skill-blue);
+}
+.box-glow-purple {
+  box-shadow: 0 0 10px var(--skill-purple), 0 0 20px var(--skill-purple), inset 0 0 5px var(--skill-purple);
+}
+.box-glow-pink {
+  box-shadow: 0 0 10px var(--skill-pink), 0 0 20px var(--skill-pink), inset 0 0 5px var(--skill-pink);
+}
+.box-glow-orange {
+  box-shadow: 0 0 10px var(--skill-orange), 0 0 20px var(--skill-orange), inset 0 0 5px var(--skill-orange);
+}
+.box-glow-magenta {
+  box-shadow: 0 0 10px var(--skill-magenta), 0 0 20px var(--skill-magenta), inset 0 0 5px var(--skill-magenta);
+}
+.box-glow-lime {
+  box-shadow: 0 0 10px var(--skill-lime), 0 0 20px var(--skill-lime), inset 0 0 5px var(--skill-lime);
+}
+
+.dot-glow {
+  box-shadow: 0 0 5px currentColor, 0 0 10px currentColor;
+}
+
+/* small helpers to ensure label lines use correct colors when tailwind doesn't pick them up */
+.bg-skill-blue { background-color: var(--skill-blue); }
+.bg-skill-purple { background-color: var(--skill-purple); }
+.bg-skill-pink { background-color: var(--skill-pink); }
+.bg-skill-orange { background-color: var(--skill-orange); }
+.bg-skill-magenta { background-color: var(--skill-magenta); }
+.bg-skill-lime { background-color: var(--skill-lime); }
+.text-skill-cyan { color: var(--skill-cyan); }
+
+/* ensure body fallback font if index.html doesn't already set it */
+body { font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
